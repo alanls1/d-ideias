@@ -1,0 +1,18 @@
+{
+  "name": "dmais-ideias",
+  "version": "1.0.0",
+  "description": "D+Ideias: MVP para cadastro e gestão das ideias do programa de melhoria contínua",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently --names api,web --prefix-colors blue,green \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "seed": "npm run seed --prefix backend",
+    "test": "npm test --prefix backend"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
