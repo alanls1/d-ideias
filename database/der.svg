@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="512" viewBox="0 0 1080 512" font-family="Segoe UI, Arial, sans-serif">
+<style>
+  .title { fill: #fff; font-size: 17px; font-weight: 700; }
+  .subtitle { fill: #dbeafe; font-size: 11px; }
+  .col { fill: #1f2937; font-size: 13px; }
+  .bold { font-weight: 700; }
+  .type { fill: #1e40af; font-size: 12px; font-family: Consolas, monospace; }
+  .extra { fill: #6b7280; font-size: 11px; text-anchor: end; }
+  .key { fill: #1f2937; font-size: 10px; font-weight: 700; text-anchor: middle; }
+  .card { fill: #374151; font-size: 14px; font-weight: 700; }
+  .rel { fill: #374151; font-size: 12px; text-anchor: middle; font-style: italic; }
+  .heading { fill: #1f2937; font-size: 20px; font-weight: 700; }
+  .legend { fill: #6b7280; font-size: 12px; }
+</style>
+<rect width="100%" height="100%" fill="#f9fafb"/>
+<text x="40" y="42" class="heading">D+Ideias · Diagrama Entidade-Relacionamento</text>
+<g>
+  <rect x="40" y="70" width="430" height="376" rx="8" fill="#fff" stroke="#1e40af" stroke-width="1.5"/>
+  <path d="M40 78 a8 8 0 0 1 8 -8 h414 a8 8 0 0 1 8 8 v38 h-430 z" fill="#1e40af"/>
+  <text x="56" y="91" class="title">ideas</text>
+  <text x="56" y="107" class="subtitle">Ideias (fichas transcritas)</text>
+  <rect x="50" y="123" width="26" height="16" rx="3" fill="#fbbf24"/><text x="63" y="135" class="key">PK</text>
+  <text x="86" y="136" class="col bold">id</text>
+  <text x="265" y="136" class="type">INTEGER</text>
+  <text x="458" y="136" class="extra">AUTOINCREMENT</text>
+  <rect x="41" y="146" width="428" height="30" fill="#f3f4f6"/>
+  <text x="86" y="166" class="col">author_registration</text>
+  <text x="265" y="166" class="type">VARCHAR(10)</text>
+  <text x="458" y="166" class="extra">NOT NULL</text>
+  <text x="86" y="196" class="col">what_to_improve</text>
+  <text x="265" y="196" class="type">TEXT</text>
+  <text x="458" y="196" class="extra">NOT NULL</text>
+  <rect x="41" y="206" width="428" height="30" fill="#f3f4f6"/>
+  <text x="86" y="226" class="col">current_process</text>
+  <text x="265" y="226" class="type">TEXT</text>
+  <text x="458" y="226" class="extra">NOT NULL</text>
+  <text x="86" y="256" class="col">how_to_improve</text>
+  <text x="265" y="256" class="type">TEXT</text>
+  <text x="458" y="256" class="extra">NOT NULL</text>
+  <rect x="41" y="266" width="428" height="30" fill="#f3f4f6"/>
+  <text x="86" y="286" class="col">expected_benefit</text>
+  <text x="265" y="286" class="type">TEXT</text>
+  <text x="458" y="286" class="extra">NOT NULL</text>
+  <text x="86" y="316" class="col">registered_on</text>
+  <text x="265" y="316" class="type">DATE</text>
+  <text x="458" y="316" class="extra">NOT NULL</text>
+  <rect x="41" y="326" width="428" height="30" fill="#f3f4f6"/>
+  <text x="86" y="346" class="col">status</text>
+  <text x="265" y="346" class="type">VARCHAR(20)</text>
+  <text x="458" y="346" class="extra">NOT NULL · &#39;NEW&#39;</text>
+  <text x="86" y="376" class="col">archived</text>
+  <text x="265" y="376" class="type">TINYINT(1)</text>
+  <text x="458" y="376" class="extra">NOT NULL · 0</text>
+  <rect x="41" y="386" width="428" height="30" fill="#f3f4f6"/>
+  <text x="86" y="406" class="col">created_at</text>
+  <text x="265" y="406" class="type">DATETIME</text>
+  <text x="458" y="406" class="extra">NOT NULL</text>
+  <text x="86" y="436" class="col">updated_at</text>
+  <text x="265" y="436" class="type">DATETIME</text>
+  <text x="458" y="436" class="extra">NOT NULL</text>
+</g>
+<g>
+  <rect x="640" y="70" width="400" height="196" rx="8" fill="#fff" stroke="#1e40af" stroke-width="1.5"/>
+  <path d="M640 78 a8 8 0 0 1 8 -8 h384 a8 8 0 0 1 8 8 v38 h-400 z" fill="#1e40af"/>
+  <text x="656" y="91" class="title">comments</text>
+  <text x="656" y="107" class="subtitle">Comentários da avaliação</text>
+  <rect x="650" y="123" width="26" height="16" rx="3" fill="#fbbf24"/><text x="663" y="135" class="key">PK</text>
+  <text x="686" y="136" class="col bold">id</text>
+  <text x="835" y="136" class="type">INTEGER</text>
+  <text x="1028" y="136" class="extra">AUTOINCREMENT</text>
+  <rect x="641" y="146" width="398" height="30" fill="#f3f4f6"/>
+  <rect x="650" y="153" width="26" height="16" rx="3" fill="#dbeafe"/><text x="663" y="165" class="key">FK</text>
+  <text x="686" y="166" class="col">idea_id</text>
+  <text x="835" y="166" class="type">INTEGER</text>
+  <text x="1028" y="166" class="extra">NOT NULL</text>
+  <text x="686" y="196" class="col">author</text>
+  <text x="835" y="196" class="type">VARCHAR(100)</text>
+  <text x="1028" y="196" class="extra">NOT NULL</text>
+  <rect x="641" y="206" width="398" height="30" fill="#f3f4f6"/>
+  <text x="686" y="226" class="col">content</text>
+  <text x="835" y="226" class="type">TEXT</text>
+  <text x="1028" y="226" class="extra">NOT NULL</text>
+  <text x="686" y="256" class="col">created_at</text>
+  <text x="835" y="256" class="type">DATETIME</text>
+  <text x="1028" y="256" class="extra">NOT NULL</text>
+</g>
+<g stroke="#374151" stroke-width="1.5" fill="none">
+  <path d="M470 131 H555 V161 H640"/>
+  <path d="M480 123 V139 M486 123 V139"/>
+  <circle cx="618" cy="161" r="5" fill="#fff"/>
+  <path d="M628 161 L640 152 M628 161 L640 170"/>
+</g>
+<text x="494" y="123" class="card">1</text>
+<text x="622" y="149" class="card">N</text>
+<text x="840" y="300" class="rel">uma ideia (ideas) possui zero ou muitos comentários (comments)</text>
+
+<text x="40" y="482" class="legend">PK = chave primária · FK = chave estrangeira (comments.idea_id → ideas.id) · status: NEW, UNDER_REVIEW, APPROVED, REJECTED · archived: 0 ou 1</text>
+</svg>
