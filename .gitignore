@@ -3,5 +3,4 @@ dist/
 *.db
 .env
 
-# Material de estudo pessoal (não faz parte da entrega)
-_estudo/
+
